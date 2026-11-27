@@ -6,6 +6,7 @@ Trabalho desenvolvido por:
 - João Manuel Freitas Ribeiro // 63980
 - Tiago Miguel Dias Miranda // 64034
 
+See the [experiment plan](EXPERIMENT_PLAN.md) for baseline results, data preparation ideas, and the plan for moving training into Python scripts.
 
 # Enviroment Setup
 
