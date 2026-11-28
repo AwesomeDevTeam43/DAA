@@ -37,6 +37,7 @@ uv run jupyter lab
 - `src/projeto/data.py`: raw input loading and schema checks.
 - `src/projeto/features.py`: the v4 column exclusions, numeric/duration parsing, median imputation, and categorical encoding.
 - `src/projeto/models.py`: decision-tree defaults and tuning grid.
+- `src/projeto/grouped.py`: grouped XGBoost preprocessing and classifier.
 - `src/projeto/evaluate.py`: holdout metrics and prediction artifacts.
 - `src/projeto/train.py`: command-line training and tuning.
 - `src/projeto/submit.py`: full-data refit and validated submission generation.
@@ -53,20 +54,24 @@ uv run projeto train --run-dir runs/tree_baseline
 
 # Original v4 tuning: 12 configurations, five inner folds, macro F1
 uv run projeto train --tune --jobs 2 --run-dir runs/tree_v4
+
+# Grouped XGBoost
+uv run projeto train --grouped --run-dir runs/grouped_v1
 ```
 
-Both retain the notebook's stratified 80/20 split and seed 42. Learned preprocessing is fitted within each training fold. `--tune` selects parameters on the training partition and evaluates the selected pipeline on the separate holdout. `inner_cv_macro_f1` and holdout F1 are different estimates. Five shared outer folds remain future work; saved holdout predictions are not full-dataset OOF predictions.
+All three retain the notebook's stratified 80/20 split and seed 42. Learned preprocessing is fitted on the training rows. For the decision tree, `--tune` selects parameters within the training partition and evaluates the selected pipeline on the separate holdout. Saved holdout predictions cover the validation partition.
 
 Each run saves `config.json`, `metrics.json`, `split.csv`, `classification_report.csv`, `confusion_matrix.csv`, `validation_predictions.csv`, and a fitted `model.pkl`. Tuned runs also save `search_results.csv`. The config records the raw-data fingerprint, feature order, seed, parameters, and environment versions. Use a new run directory for each experiment; existing directories are never overwritten. Omitting `--run-dir` creates a timestamped directory.
 
-The v4 recipe is preserved for this refactor: no BMI, new response-state features, or model challengers have been added. The duration parser retains the original HHMM behavior; stricter validity rules should be tested as a separate experiment.
+The decision tree uses the v4 preprocessing recipe. Grouped XGBoost uses the numeric conversions, BMI, and age cutoffs from the grouped notebook experiment.
 
 ## Generate a submission
 
 ```bash
 uv run projeto submit --run-dir runs/tree_v4 --output submission/tree_v4.csv
+uv run projeto submit --run-dir runs/grouped_v1 --output submission/submission_xgboost_grouped_v1.csv
 ```
 
-This clones the selected pipeline, refits it on all labelled rows, preserves test row order, and checks columns, sample IDs, row count, missing predictions, and class codes 0–15. The raw files must match the selected run. It refuses to overwrite an existing CSV and does not upload to Kaggle. Load `model.pkl` only from trusted local runs; it is a Python pickle. Keep the source version with each experiment, because feature functions are loaded from the installed package.
+The run directory identifies the model. The command clones the saved estimator, refits it on all labelled rows, preserves test row order, and checks columns, sample IDs, row count, missing predictions, and class codes 0–15. The raw files must match the selected run. It refuses to overwrite an existing CSV and does not upload to Kaggle. Load `model.pkl` only from trusted local runs because it is a Python pickle. Keep the source version with each experiment because the model and feature functions are loaded from the installed package.
 
 The same CLI is available as `uv run python -m projeto ...`.
