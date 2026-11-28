@@ -1,0 +1,41 @@
+path,bytes,kind,cells,status,rows,columns,sha256
+C:\Users\Gonki\Desktop\UM\DAA\pls\a10\daa_pl_10_rl_ql_sar(1).ipynb,23217,notebook,40.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a10\daa_pl_10_svm.ipynb,44232,notebook,121.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a10\rl pendulum.mp4,7999100,video,,inventoried; not played,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a2\daa_pl_2.ipynb,80991,notebook,47.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a2\datasets.zip::CallsData.csv,247573,table,,entire table parsed; schema and missingness inspected,3333.0,16.0,512097b5d8cf7574050ed3f57fa46df87450e90ce558180c2235845ee4cd34a6
+C:\Users\Gonki\Desktop\UM\DAA\pls\a2\datasets.zip::ContractData.csv,101752,table,,entire table parsed; schema and missingness inspected,3333.0,7.0,478c5c55ebe0bc653d2087bd438f10400454c511d193d4991804c95d0e62c6b5
+C:\Users\Gonki\Desktop\UM\DAA\pls\a2\datasets.zip::titanic_dataset.csv,61194,table,,entire table parsed; schema and missingness inspected,891.0,12.0,7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f
+C:\Users\Gonki\Desktop\UM\DAA\pls\a3\daa_pl_3.ipynb,5197253,notebook,50.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a3\datasets3.zip::EPL_Player_Stats_2017_2018.csv,60059,table,,entire table parsed; schema and missingness inspected,515.0,26.0,0e6c915b37b44fb8450a53dbe10b2d255016796afbaaff329f61bfa67f365aa5
+C:\Users\Gonki\Desktop\UM\DAA\pls\a3\datasets3.zip::wine.csv,11587,table,,entire table parsed; schema and missingness inspected,178.0,14.0,45993f0fe0fbc9f6ac7440d4d82fd45cc0b557fdd0ebdcff7b45fbbd76a865e9
+C:\Users\Gonki\Desktop\UM\DAA\pls\a3\datasets3.zip::sentiment_analysis.csv,1332189,table,,entire table parsed; schema and missingness inspected,15167.0,16.0,3a922dfa28fe522004c4aadf4d48d5f0ebaf32a2c646d3e0218eb29e652e2769
+C:\Users\Gonki\Desktop\UM\DAA\pls\a4\(4)DAA_datasets.zip::advertising.csv,107424,table,,entire table parsed; schema and missingness inspected,1000.0,10.0,00f638aa4103ebf52935d3a62a60328100cc02a8111ca2b4769b4b3596f498f9
+C:\Users\Gonki\Desktop\UM\DAA\pls\a4\(4)DAA_datasets.zip::EcommerceCustomers.csv,87360,table,,entire table parsed; schema and missingness inspected,500.0,8.0,86346cd9d5f4082cc9f489c4f837f154cfe365ec71fc822eda9ea4103461f3d8
+C:\Users\Gonki\Desktop\UM\DAA\pls\a4\(4)DAA_datasets.zip::titanic_test.csv,28210,table,,entire table parsed; schema and missingness inspected,418.0,11.0,5c78320a80dc159b35c408363be46a5d93f078183d539db75ee42a796d6a4e95
+C:\Users\Gonki\Desktop\UM\DAA\pls\a4\(4)DAA_datasets.zip::titanic_train.csv,60302,table,,entire table parsed; schema and missingness inspected,891.0,12.0,4a437fde05fe5264e1701a7387ac6fb75393772ba38bb2c9c566405af5af4bd7
+C:\Users\Gonki\Desktop\UM\DAA\pls\a4\(4)DAA_datasets.zip::USA_Housing.csv,726209,table,,entire table parsed; schema and missingness inspected,5000.0,7.0,e82882cdc7e74d4f5ac685f2bffbdb34a0e2fc07c0d5b3a576e0bc9a04af60dd
+C:\Users\Gonki\Desktop\UM\DAA\pls\a4\daa_pl_4_I-Linear.ipynb,1538854,notebook,59.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a4\daa_pl_4_II-Logistic.ipynb,89141,notebook,55.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a5\daa_pl_5_I-FE.ipynb,281711,notebook,98.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a5\daa_pl_5_II-DT.ipynb,3697713,notebook,82.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a5\incidents.csv,578598,table,,entire table parsed; schema and missingness inspected,5000.0,13.0,0451396a20721f80a34520142a129cb66294bd7f94ae80a62c00543d3879b5b8
+C:\Users\Gonki\Desktop\UM\DAA\pls\a6\daa_pl_6(1).ipynb,29764,notebook,166.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a7\daa_pl_7.ipynb,24412,notebook,117.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a7\titanic.csv,60302,table,,entire table parsed; schema and missingness inspected,891.0,12.0,4a437fde05fe5264e1701a7387ac6fb75393772ba38bb2c9c566405af5af4bd7
+C:\Users\Gonki\Desktop\UM\DAA\pls\a8\daa_pl8_notebooks.zip::daa_pl_8_mlpc_M1.ipynb,16959,notebook,47.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a8\daa_pl8_notebooks.zip::daa_pl_8_mlpc_M2.ipynb,11999,notebook,30.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a8\daa_pl8_notebooks.zip::daa_pl_8_mlpc_M3.ipynb,18433,notebook,53.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a8\daa_pl8_notebooks.zip::daa_pl_8_mlpc_M4.ipynb,11693,notebook,30.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a8\daa_pl8_notebooks.zip::daa_pl_8_mlpc_M5.ipynb,15050,notebook,33.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a8\titanic_ds.csv,24951,table,,entire table parsed; schema and missingness inspected,891.0,9.0,bd7349de06a5475cc048eaf78a677d2ef19255ea8fb116c0cda5fcffce0bef36
+C:\Users\Gonki\Desktop\UM\DAA\pls\a9\daa_datasets_pl9.zip::titanic_train_fe.csv,24059,table,,entire table parsed; schema and missingness inspected,891.0,9.0,19eb4f70c9a4df259b35c1cd8b8cb11d04d482e0991300f0076e8289307b5c32
+C:\Users\Gonki\Desktop\UM\DAA\pls\a9\daa_datasets_pl9.zip::College_Data.csv,78070,table,,entire table parsed; schema and missingness inspected,777.0,19.0,a14e0e8e781e4ff47e3b8d5338f36b223b33f18c6668deb2e7af126382559bb1
+C:\Users\Gonki\Desktop\UM\DAA\pls\a9\daa_datasets_pl9.zip::College_Data,78070,table,,entire table parsed; schema and missingness inspected,777.0,19.0,a14e0e8e781e4ff47e3b8d5338f36b223b33f18c6668deb2e7af126382559bb1
+C:\Users\Gonki\Desktop\UM\DAA\pls\a9\daa_datasets_pl9.zip::titanic_test_fe.csv,10878,table,,entire table parsed; schema and missingness inspected,418.0,8.0,60c26ea18deea02dbfc7e74307b2dd85c779093b1625c60ee13f99ae959e255b
+C:\Users\Gonki\Desktop\UM\DAA\pls\a9\daa_nbs_pl9(1).zip::daa_nbs_pl9/AE_MLP_Titanic.pth,6909,checkpoint,,tensor shapes inspected,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a9\daa_nbs_pl9(1).zip::daa_nbs_pl9/daa_pl_9_ae.ipynb,472277,notebook,82.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a9\daa_nbs_pl9(1).zip::daa_nbs_pl9/daa_pl_9_ficha.ipynb,1146111,notebook,121.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a9\daa_nbs_pl9(1).zip::daa_nbs_pl9/daa_pl_9_I.ipynb,7081,notebook,36.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a9\daa_nbs_pl9(1).zip::daa_nbs_pl9/daa_pl_9_II.ipynb,6661,notebook,33.0,all source cells reviewed; not executed,,,
+C:\Users\Gonki\Desktop\UM\DAA\pls\a9\daa_nbs_pl9(1).zip::daa_nbs_pl9/daa_pl_9_III.ipynb,12095,notebook,52.0,all source cells reviewed; not executed,,,

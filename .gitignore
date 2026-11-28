@@ -221,3 +221,6 @@ __marimo__/
 
 #yipeeeee
 .direnv/
+
+# Reproducible experiment outputs (regenerate with the documented commands).
+runs/
