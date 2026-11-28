@@ -1,6 +1,0 @@
-# Local PDF renderings, OCR, and extraction helpers are review working files.
-*
-!.gitignore
-!coverage.csv
-!support_inventory.csv
-!index.json
