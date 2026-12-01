@@ -224,3 +224,5 @@ __marimo__/
 
 # Reproducible experiment outputs (regenerate with the documented commands).
 runs/
+
+.virtual_documents/
