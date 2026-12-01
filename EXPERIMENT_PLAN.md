@@ -1,5 +1,13 @@
 # Age-band prediction experiment plan
 
+## Repository status after the v4 refactor
+
+The current EDA notebook is separated from training. The original v4 notebook is retained in Git commit `307a8ae`; its recipe now lives in `src/projeto/features.py` and `models.py`. Use the README's `projeto train` and `projeto submit` commands. `notebooks/02_model_analysis.ipynb` reads saved run artifacts.
+
+The full v4 grid search was reproduced: depth 9, minimum leaf size 1, inner five-fold macro F1 **0.39554236**, and separate 20% holdout macro F1 **0.41504424**. The depth-7 reference using the same v4 preprocessing scores **0.41749986** on that holdout. The team reports Kaggle macro F1 around **0.37**. Earlier exploratory results below are historical comparisons with different recipes; the XGBoost experiments still need reproducible implementations. Shared five-fold outer evaluation remains planned, rather than an implemented feature of this migration.
+
+The earlier descriptions below of empty source modules and the first notebook's dropped numeric inputs describe the historical project state, not the current v4 implementation. The full course review and implementation status are stored in `IMPLEMENTATION_PLAN.md`.
+
 The project predicts one of 16 ordered `AGE_RANGE` classes from Portugal’s 2019 health survey. The competition uses macro F1 and expects the original class codes `0` through `15`. The assignment also asks us to characterize the age groups and investigate respondents whose health and lifestyle profiles differ substantially from what the model expects for their declared age.
 
 The supplied files contain 10,962 labelled rows, 3,655 test rows, and 236 input columns. The smallest class, `1`, has 172 labelled examples. Five-fold validation gives that class roughly 34 examples per validation fold, so a few predictions can move its F1 considerably.
