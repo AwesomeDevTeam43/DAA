@@ -8,7 +8,7 @@ O projeto usa o inquérito português de saúde de 2019 para prever o escalão e
 
 ## O que encontrámos e o que mudámos
 
-O inquérito tem **10 962 respostas rotuladas para treino** e **3 655 para teste**. Há 16 escalões etários e alguns são pouco representados. O escalão 1, por exemplo, tem apenas 172 respostas. Na exploração, distinguimos campos vazios, respostas «Sem resposta» e perguntas «Não aplicável». Uma pergunta pode ficar por responder porque o próprio inquérito determina que a pessoa deve saltá-la. [Notebook de exploração](notebooks/01_exploring_data_revisto.ipynb)
+O inquérito tem **10 962 respostas rotuladas para treino** e **3 655 para teste**. Há 16 escalões etários e alguns são pouco representados. O escalão 1, por exemplo, tem apenas 172 respostas. Na exploração, distinguimos campos vazios, respostas «Sem resposta» e perguntas «Não aplicável». Uma pergunta pode ficar por responder porque o próprio inquérito determina que a pessoa deve saltá-la. [Notebook de exploração](notebooks/01_exploring_data.ipynb)
 
 ### Campos que retirámos
 
@@ -77,3 +77,16 @@ A análise exploratória encontrou um efeito do encaminhamento do inquérito. A 
 Para investigar perfis discrepantes, falta avaliar um conjunto de variáveis de saúde e estilo de vida com o encaminhamento auditado. O plano é produzir uma previsão fora da amostra para cada respondente rotulado, medir a dimensão e a direção da discrepância e considerar a incerteza antes de escolher casos. A importância por permutação pode ajudar a identificar os fatores mais relevantes para o modelo, e SHAP pode ajudar a explicar previsões individuais. As discrepâncias devem ser interpretadas como perfis invulgares face aos padrões observados neste inquérito. [PL7, importância por permutação, p. 31](material/DAA-PL7.pdf#page=31) · [PL7, SHAP, pp. 34–36](material/DAA-PL7.pdf#page=34)
 
 Falta completar a caracterização dos 16 escalões, com contagens e denominadores adequados a cada pergunta, e a análise dos casos individuais. A validação em cinco partições comuns e as experiências com redes neuronais, SVM, agrupamento e autoencoders constam do plano de trabalho. O relatório final deve reunir metodologia, resultados, análise crítica e instruções de reprodução em até 20 páginas. [Plano de implementação](IMPLEMENTATION_PLAN.md) · [Enunciado](material/Enunciado.pdf)
+
+## Estado atual para o checkpoint
+
+- A exploração dos dados está organizada no notebook 01.
+- A árvore de decisão tem treino, pesquisa de hiperparâmetros, avaliação
+  e geração de submissões disponíveis em scripts Python.
+- O notebook 02 analisa os resultados guardados da árvore v4 ajustada.
+- Os notebooks 03 e 04 documentam experiências com XGBoost e ainda
+  contêm código de treino. A hierarquia também está implementada
+  em `src/projeto/grouped.py`.
+- O melhor resultado público apresentado no Kaggle é **0,47**.
+- Falta avaliar os modelos em várias partições comuns, completar
+  a caracterização dos escalões e investigar os perfis discrepantes.
